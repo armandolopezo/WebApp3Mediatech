@@ -1,6 +1,6 @@
 
 @description('Nombre base para la cuenta de almacenamiento (solo minúsculas y números, 3-24 caracteres).')
-param storageAccountName string
+param storageAccountName string = 'webapp3mediatech'
 
 @description('Ubicación del recurso en Azure.')
 param location string = resourceGroup().location
