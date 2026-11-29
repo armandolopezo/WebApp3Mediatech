@@ -1,1 +1,3 @@
-
+AppServiceHTTPLogs
+| where TimeGenerated > ago(24h)
+| count
