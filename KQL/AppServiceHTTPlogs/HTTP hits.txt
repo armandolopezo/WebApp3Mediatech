@@ -1,0 +1,4 @@
+AppServiceHTTPLogs
+| where TimeGenerated > ago(24h)
+| where CsUriStem !endswith ".css" and CsUriStem !endswith ".js" and CsUriStem !endswith ".ico"
+| summarize Hits = count() by bin(TimeGenerated, 1h)
