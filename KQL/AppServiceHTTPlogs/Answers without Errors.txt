@@ -1,0 +1,4 @@
+AppServiceHTTPLogs
+| where TimeGenerated > ago(24h)
+| where ScStatus between (200 .. 399)
+| count
