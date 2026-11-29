@@ -1,1 +1,1 @@
-
+Also view records in AppServiceConsoleLogs
