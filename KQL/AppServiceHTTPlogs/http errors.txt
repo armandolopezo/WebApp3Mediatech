@@ -1,0 +1,4 @@
+AppServiceHTTPLogs
+| where TimeGenerated > ago(24h)
+| where ScStatus >= 400
+| summarize TotalErrors = count(), ServerErrors5xx = countif(ScStatus >= 500), ClientErrors4xx = countif(ScStatus between (400 .. 499))
