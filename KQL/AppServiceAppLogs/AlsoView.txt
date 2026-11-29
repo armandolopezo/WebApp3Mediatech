@@ -1,1 +1,2 @@
+Also view records in AppServiceAppLogs
 
