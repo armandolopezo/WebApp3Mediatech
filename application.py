@@ -101,7 +101,7 @@ def index():
         <body>
             <h1>Welcome! My First Python WEB app, greetings ARMANDO LOPEZ (February 03, 2026) - WAIT SOME SECONDS BEFORE REDIRECTING</h1>
             <p><strong>Your IP:</strong> {user_ip}</p>
-            <!--  <meta http-equiv="refresh" content="10;url=http://mediatech.com.ec/" /> -->
+            <meta http-equiv="refresh" content="10;url=http://mediatech.com.ec/" />
         </body>
     </html>
     """
